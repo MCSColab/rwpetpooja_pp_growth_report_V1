@@ -1,0 +1,29 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Temporary and Downloaded Files
+.tmp/
+downloads/
+processed/
+*.xlsx
+*.csv
+
+# Sensitive Credentials
+.env
+settings.json
+
+# Logs
+logs/*.log*
+error_*.html
+error_*.png
+
+# IDE Config
+.vscode/
+.idea/
